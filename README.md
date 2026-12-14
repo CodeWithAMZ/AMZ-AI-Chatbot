@@ -33,7 +33,12 @@ A lightweight desktop AI chatbot built with **Python** and **Flet**. It connects
 ```text
 AMZ-AI-Chatbot/
 ├── main.py
-└── config.py
+├── config.py
+├── requirements.txt
+├── LICENSE
+└── assets/
+    ├── chatbot-english.png
+    └── chatbot-persian.webp
 ```
 
 ## Requirements | پیش‌نیازها
@@ -42,11 +47,13 @@ AMZ-AI-Chatbot/
 - Flet 0.28.3
 - Requests
 
-Install dependencies | نصب وابستگی‌ها:
+Install all required packages from the project directory | نصب تمام وابستگی‌ها از پوشه پروژه:
 
 ```bash
-pip install flet==0.28.3 requests
+python -m pip install -r requirements.txt
 ```
+
+The `requirements.txt` file pins Flet to version `0.28.3` and installs the `requests` library. | فایل `requirements.txt` نسخه Flet را روی `0.28.3` ثابت می‌کند و کتابخانه `requests` را نصب می‌کند.
 
 ## API Configuration | تنظیمات API
 
