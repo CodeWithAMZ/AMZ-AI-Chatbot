@@ -62,6 +62,10 @@ After configuring your API key, run:
 python main.py
 ```
 
+## License
+
+This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and distribute it under the terms of that license. The copyright and license notice must be retained.
+
 ## Built With
 
 - Python
