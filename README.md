@@ -10,7 +10,7 @@ A lightweight desktop AI chatbot built with **Python** and **Flet**. It connects
 
 | English UI | رابط فارسی |
 |:---:|:---:|
-| <img src="./file_00000000ff9081f4a692221f65928a53.png" alt="AMZ AI ChatBot English interface" width="100%"> | <img src="./file_00000000ec4881f49fdb9a217c158813.webp" alt="رابط فارسی AMZ AI ChatBot" width="100%"> |
+| <img src="./assets/chatbot-english.png" alt="AMZ AI ChatBot English interface" width="100%"> | <img src="./assets/chatbot-persian.webp" alt="رابط فارسی AMZ AI ChatBot" width="100%"> |
 
 ---
 
